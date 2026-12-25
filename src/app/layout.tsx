@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Website Clone",
-  description: "Pixel-perfect website clone",
+  title: "Nytt havhus i Steigen",
+  description: "Havhus med utsikt mot Lofotveggen i Steigen, Nordland.",
 };
 
 export default function RootLayout({
